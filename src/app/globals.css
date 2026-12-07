@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
-/* Tokens from Abstract's design guidelines (v3): one white plane, neutral
-   borders instead of shadows, and Abstract green only for the primary action. */
+/* Tokens from Abstract API's design guidelines (v3): one white plane, neutral
+   borders instead of shadows, and Abstract API green only for the primary action. */
 :root {
   color-scheme: light;
   --background: #fff;
