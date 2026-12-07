@@ -1,4 +1,4 @@
-// Links back to Abstract carry UTM tags so signups from this template are
+// Links back to Abstract API carry UTM tags so signups from this template are
 // attributed to Vercel.
 function withUtm(url: URL): string {
   url.searchParams.set("utm_source", "vercel");

@@ -138,7 +138,7 @@ function ProductResult<T>({
           Not connected. Set <code className="font-mono text-foreground">{envVar}</code>{" "}
           with a key from the{" "}
           <a href={DASHBOARD_URL} className="text-link underline">
-            Abstract dashboard
+            Abstract API dashboard
           </a>
           .
         </p>

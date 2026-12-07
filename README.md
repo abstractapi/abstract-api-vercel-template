@@ -1,6 +1,6 @@
 # Signup risk checks with Abstract API
 
-A Next.js signup form that checks every new account with [Abstract](https://www.abstractapi.com/?utm_source=vercel&utm_medium=template&utm_campaign=abstract-api-vercel-template) before creating it. It sends the email address, phone number and IP address to three Abstract products, then allows, flags or blocks the signup with rules you edit in one file.
+A Next.js signup form that checks every new account with [Abstract API](https://www.abstractapi.com/?utm_source=vercel&utm_medium=template&utm_campaign=abstract-api-vercel-template) before creating it. It sends the email address, phone number and IP address to three Abstract API products, then allows, flags or blocks the signup with rules you edit in one file.
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fabstractapi%2Fabstract-api-vercel-template&project-name=abstract-api-signup-checks&repository-name=abstract-api-signup-checks&integration-ids=oac_DMEIgl5tpLFotArD8JRb5PtP)
 
@@ -24,14 +24,14 @@ cp .env.example .env.local   # then paste your keys
 npm run dev
 ```
 
-Get your keys in the [Abstract dashboard](https://app.abstractapi.com/?utm_source=vercel&utm_medium=template&utm_campaign=abstract-api-vercel-template). The integration stores them in Vercel as Secrets, which can't be read back, so copy them from the dashboard into `.env.local`.
+Get your keys in the [Abstract API dashboard](https://app.abstractapi.com/?utm_source=vercel&utm_medium=template&utm_campaign=abstract-api-vercel-template). The integration stores them in Vercel as Secrets, which can't be read back, so copy them from the dashboard into `.env.local`.
 
 In `next dev` the form runs in test mode: it shows an IP address field, because your own requests come from `localhost`, and a button that fills a risky signup.
 
 ## Make it yours
 
 - **Rules:** [`src/lib/rules.ts`](src/lib/rules.ts) decides the verdict. Any `block` reason blocks the signup, any `review` reason flags it, and no reason allows it.
-- **Products:** using one or two Abstract products? Remove the others from `CHECKS` in [`src/lib/checks.ts`](src/lib/checks.ts). Their form field and their rules go away.
+- **Products:** using one or two Abstract API products? Remove the others from `CHECKS` in [`src/lib/checks.ts`](src/lib/checks.ts). Their form field and their rules go away.
 - **Account creation:** [`src/lib/create-account.ts`](src/lib/create-account.ts) is a stub. Call your auth provider there (Clerk, Auth.js, Supabase, ...). Signups with a `review` verdict reach it too, so you can hold them for review or ask for extra verification.
 - **Form:** [`src/components/signup-form.tsx`](src/components/signup-form.tsx) and the server action in [`src/app/actions.ts`](src/app/actions.ts).
 
@@ -45,7 +45,7 @@ If you deploy this as a public demo rather than a signup page, protect your quot
 
 ## Learn more
 
-- [Abstract documentation](https://docs.abstractapi.com/?utm_source=vercel&utm_medium=template&utm_campaign=abstract-api-vercel-template)
+- [Abstract API documentation](https://docs.abstractapi.com/?utm_source=vercel&utm_medium=template&utm_campaign=abstract-api-vercel-template)
 - [Next.js Server Actions](https://nextjs.org/docs/app/guides/forms)
 
 ## License

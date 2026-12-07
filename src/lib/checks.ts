@@ -1,6 +1,6 @@
 import type { ProductId } from "@/lib/types";
 
-// The checks every signup runs. Using only one or two Abstract products?
+// The checks every signup runs. Using only one or two Abstract API products?
 // Remove the others from this list: their form field and their rules go away.
 export const CHECKS: ProductId[] = ["email", "phone", "ip"];
 
